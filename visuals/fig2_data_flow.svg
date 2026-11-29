@@ -1,0 +1,27 @@
+
+<svg width="800" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="300" fill="#ffffff"/>
+  <rect x="20" y="100" width="120" height="60" fill="#eeeeee" stroke="#333"/>
+  <text x="80" y="135" font-family="Times New Roman" font-size="14" text-anchor="middle">Client Request</text>
+  
+  <line x1="140" y1="130" x2="220" y2="130" stroke="#333" stroke-width="2"/>
+  <polygon points="210,125 220,130 210,135" fill="#333"/>
+
+  <rect x="220" y="100" width="160" height="60" fill="#bbdefb" stroke="#1976d2"/>
+  <text x="300" y="135" font-family="Times New Roman" font-size="14" text-anchor="middle">API Scoping Gateway</text>
+
+  <line x1="380" y1="130" x2="460" y2="130" stroke="#333" stroke-width="2"/>
+  <polygon points="450,125 460,130 450,135" fill="#333"/>
+
+  <rect x="460" y="40" width="160" height="60" fill="#c8e6c9" stroke="#388e3c"/>
+  <text x="540" y="75" font-family="Times New Roman" font-size="14" text-anchor="middle">Deterministic Logic</text>
+
+  <rect x="460" y="160" width="160" height="60" fill="#e1bee7" stroke="#8e24aa"/>
+  <text x="540" y="195" font-family="Times New Roman" font-size="14" text-anchor="middle">Advisory Generation</text>
+
+  <line x1="620" y1="70" x2="680" y2="110" stroke="#333" stroke-width="2"/>
+  <line x1="620" y1="190" x2="680" y2="150" stroke="#333" stroke-width="2"/>
+  
+  <rect x="680" y="100" width="100" height="60" fill="#ffcc80" stroke="#f57c00"/>
+  <text x="730" y="135" font-family="Times New Roman" font-size="14" text-anchor="middle">Database</text>
+</svg>

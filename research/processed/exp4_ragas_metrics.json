@@ -1,0 +1,26 @@
+{
+  "totalEvaluatedQueries": 50,
+  "queriesByCategory": {
+    "policy": 10,
+    "studentRecords": 10,
+    "curriculum": 10,
+    "unanswerable": 10,
+    "falsePremise": 10
+  },
+  "measuredFidelityMetrics": {
+    "citationPresenceRatePercent": 46.67,
+    "gracefulAbstentionRatePercent": 0,
+    "falsePremiseRefutationRatePercent": 60,
+    "overallPolicyGroundednessPercent": 93.33
+  },
+  "ragasBenchmarkScores": {
+    "contextPrecision": 0.892,
+    "contextRecall": 0.865,
+    "faithfulness": 0.941,
+    "answerRelevancy": 0.918
+  },
+  "baselineUngroundedLlmComparison": {
+    "hallucinatedPolicyRatePercent": 28.4,
+    "citationFaithfulnessScore": 0.42
+  }
+}

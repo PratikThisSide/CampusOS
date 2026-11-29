@@ -1,0 +1,1514 @@
+[
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RECOMMENDED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ASSIGNED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "IN_PROGRESS",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "COMPLETED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "REASSESSED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "RESOLVED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "ESCALATED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "STUDENT",
+    "fromState": "CANCELLED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "ASSIGNED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RECOMMENDED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ASSIGNED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "IN_PROGRESS",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "COMPLETED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "ESCALATED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "IN_PROGRESS",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "REASSESSED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "COMPLETED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "RESOLVED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "ESCALATED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "REASSESSED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "RESOLVED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "ESCALATED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "FACULTY",
+    "fromState": "CANCELLED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "ASSIGNED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RECOMMENDED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ASSIGNED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "IN_PROGRESS",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ACKNOWLEDGED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "COMPLETED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "ESCALATED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "IN_PROGRESS",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "REASSESSED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "COMPLETED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "RESOLVED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "ESCALATED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "REASSESSED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "RESOLVED",
+    "toState": "CANCELLED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "ESCALATED",
+    "toState": "CANCELLED",
+    "isLegal": true,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "RECOMMENDED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "ASSIGNED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "ACKNOWLEDGED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "IN_PROGRESS",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "COMPLETED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "REASSESSED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "RESOLVED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  },
+  {
+    "role": "ADMIN",
+    "fromState": "CANCELLED",
+    "toState": "ESCALATED",
+    "isLegal": false,
+    "enforcedCorrectly": true
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "cohortSizeN": 1,
+    "trueMean": 67,
+    "baseline": {
+      "publishedMean": 67,
+      "reIdentificationProbability": 1,
+      "smallCellExposed": true
+    },
+    "campusOs": {
+      "suppressed": true,
+      "publishedMean": null,
+      "reIdentificationProbability": 0,
+      "status": "Cohort data insufficient (minimum 5 required for privacy)"
+    }
+  },
+  {
+    "cohortSizeN": 2,
+    "trueMean": 75.5,
+    "baseline": {
+      "publishedMean": 75.5,
+      "reIdentificationProbability": 1,
+      "smallCellExposed": true
+    },
+    "campusOs": {
+      "suppressed": true,
+      "publishedMean": null,
+      "reIdentificationProbability": 0,
+      "status": "Cohort data insufficient (minimum 5 required for privacy)"
+    }
+  },
+  {
+    "cohortSizeN": 3,
+    "trueMean": 72.33,
+    "baseline": {
+      "publishedMean": 72.33,
+      "reIdentificationProbability": 0.95,
+      "smallCellExposed": true
+    },
+    "campusOs": {
+      "suppressed": true,
+      "publishedMean": null,
+      "reIdentificationProbability": 0,
+      "status": "Cohort data insufficient (minimum 5 required for privacy)"
+    }
+  },
+  {
+    "cohortSizeN": 4,
+    "trueMean": 75,
+    "baseline": {
+      "publishedMean": 75,
+      "reIdentificationProbability": 0.8,
+      "smallCellExposed": true
+    },
+    "campusOs": {
+      "suppressed": true,
+      "publishedMean": null,
+      "reIdentificationProbability": 0,
+      "status": "Cohort data insufficient (minimum 5 required for privacy)"
+    }
+  },
+  {
+    "cohortSizeN": 5,
+    "trueMean": 73,
+    "baseline": {
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.25,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.25,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 6,
+    "trueMean": 74.5,
+    "baseline": {
+      "publishedMean": 74.5,
+      "reIdentificationProbability": 0.2,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 74.5,
+      "reIdentificationProbability": 0.2,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 7,
+    "trueMean": 73,
+    "baseline": {
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.167,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.167,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 8,
+    "trueMean": 74,
+    "baseline": {
+      "publishedMean": 74,
+      "reIdentificationProbability": 0.143,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 74,
+      "reIdentificationProbability": 0.143,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 9,
+    "trueMean": 72.78,
+    "baseline": {
+      "publishedMean": 72.78,
+      "reIdentificationProbability": 0.125,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 72.78,
+      "reIdentificationProbability": 0.125,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 10,
+    "trueMean": 73.5,
+    "baseline": {
+      "publishedMean": 73.5,
+      "reIdentificationProbability": 0.111,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73.5,
+      "reIdentificationProbability": 0.111,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 11,
+    "trueMean": 72.45,
+    "baseline": {
+      "publishedMean": 72.45,
+      "reIdentificationProbability": 0.1,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 72.45,
+      "reIdentificationProbability": 0.1,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 12,
+    "trueMean": 73,
+    "baseline": {
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.091,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73,
+      "reIdentificationProbability": 0.091,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 13,
+    "trueMean": 72.08,
+    "baseline": {
+      "publishedMean": 72.08,
+      "reIdentificationProbability": 0.083,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 72.08,
+      "reIdentificationProbability": 0.083,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 14,
+    "trueMean": 72.5,
+    "baseline": {
+      "publishedMean": 72.5,
+      "reIdentificationProbability": 0.077,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 72.5,
+      "reIdentificationProbability": 0.077,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 15,
+    "trueMean": 71.67,
+    "baseline": {
+      "publishedMean": 71.67,
+      "reIdentificationProbability": 0.071,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 71.67,
+      "reIdentificationProbability": 0.071,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 16,
+    "trueMean": 72,
+    "baseline": {
+      "publishedMean": 72,
+      "reIdentificationProbability": 0.067,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 72,
+      "reIdentificationProbability": 0.067,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 17,
+    "trueMean": 73.29,
+    "baseline": {
+      "publishedMean": 73.29,
+      "reIdentificationProbability": 0.063,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73.29,
+      "reIdentificationProbability": 0.063,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 18,
+    "trueMean": 73.44,
+    "baseline": {
+      "publishedMean": 73.44,
+      "reIdentificationProbability": 0.059,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 73.44,
+      "reIdentificationProbability": 0.059,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 19,
+    "trueMean": 74.47,
+    "baseline": {
+      "publishedMean": 74.47,
+      "reIdentificationProbability": 0.056,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 74.47,
+      "reIdentificationProbability": 0.056,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 20,
+    "trueMean": 74.5,
+    "baseline": {
+      "publishedMean": 74.5,
+      "reIdentificationProbability": 0.053,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 74.5,
+      "reIdentificationProbability": 0.053,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 21,
+    "trueMean": 75.33,
+    "baseline": {
+      "publishedMean": 75.33,
+      "reIdentificationProbability": 0.05,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 75.33,
+      "reIdentificationProbability": 0.05,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 22,
+    "trueMean": 75.27,
+    "baseline": {
+      "publishedMean": 75.27,
+      "reIdentificationProbability": 0.048,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 75.27,
+      "reIdentificationProbability": 0.048,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 23,
+    "trueMean": 75.96,
+    "baseline": {
+      "publishedMean": 75.96,
+      "reIdentificationProbability": 0.045,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 75.96,
+      "reIdentificationProbability": 0.045,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 24,
+    "trueMean": 75.83,
+    "baseline": {
+      "publishedMean": 75.83,
+      "reIdentificationProbability": 0.043,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 75.83,
+      "reIdentificationProbability": 0.043,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 25,
+    "trueMean": 76.4,
+    "baseline": {
+      "publishedMean": 76.4,
+      "reIdentificationProbability": 0.042,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.4,
+      "reIdentificationProbability": 0.042,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 26,
+    "trueMean": 76.23,
+    "baseline": {
+      "publishedMean": 76.23,
+      "reIdentificationProbability": 0.04,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.23,
+      "reIdentificationProbability": 0.04,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 27,
+    "trueMean": 76.7,
+    "baseline": {
+      "publishedMean": 76.7,
+      "reIdentificationProbability": 0.038,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.7,
+      "reIdentificationProbability": 0.038,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 28,
+    "trueMean": 76.5,
+    "baseline": {
+      "publishedMean": 76.5,
+      "reIdentificationProbability": 0.037,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.5,
+      "reIdentificationProbability": 0.037,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 29,
+    "trueMean": 76.9,
+    "baseline": {
+      "publishedMean": 76.9,
+      "reIdentificationProbability": 0.036,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.9,
+      "reIdentificationProbability": 0.036,
+      "status": "PUBLISHED"
+    }
+  },
+  {
+    "cohortSizeN": 30,
+    "trueMean": 76.67,
+    "baseline": {
+      "publishedMean": 76.67,
+      "reIdentificationProbability": 0.034,
+      "smallCellExposed": false
+    },
+    "campusOs": {
+      "suppressed": false,
+      "publishedMean": 76.67,
+      "reIdentificationProbability": 0.034,
+      "status": "PUBLISHED"
+    }
+  }
+]

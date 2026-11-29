@@ -1,0 +1,170 @@
+{
+  "input": "C:\\Users\\prati\\Desktop\\Antigravity smart-campus-erp-fixed\\CAMPUSOS_HUMAN_EDITED_RESEARCH_PAPER.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 24147
+  },
+  "direct_run_formatting_runs": 160,
+  "direct_paragraph_formatting_paragraphs": 163,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "Pratik Raj, Sumit Arun Hirve, Smith Deshmukh, Ayush Dongare, Yash Mate",
+      "style": "Normal"
+    },
+    {
+      "para_index": 8,
+      "text": "I. INTRODUCTION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 15,
+      "text": "II. RELATED WORK",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "III. SYSTEM DESIGN",
+      "style": "Normal"
+    },
+    {
+      "para_index": 22,
+      "text": "TABLE I. RESPONSIBILITIES IN THE TWO PROCESSING PLANES",
+      "style": "Normal"
+    },
+    {
+      "para_index": 26,
+      "text": "IV. ACADEMIC SERVICES AND ADVISORY RETRIEVAL",
+      "style": "Normal"
+    },
+    {
+      "para_index": 31,
+      "text": "V. RISK SCORING AND CASE GOVERNANCE",
+      "style": "Normal"
+    },
+    {
+      "para_index": 33,
+      "text": "TABLE II. RISK FACTORS AND CONFIGURED WEIGHTS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 37,
+      "text": "VI. AUTHORIZATION AND PRIVACY CONTROLS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 42,
+      "text": "VII. EVALUATION DESIGN",
+      "style": "Normal"
+    },
+    {
+      "para_index": 47,
+      "text": "VIII. EMPIRICAL RESULTS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 50,
+      "text": "TABLE III. SELECTED SIMULATION AND RISK RESULTS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 53,
+      "text": "VIII. EMPIRICAL RESULTS (CONTINUED)",
+      "style": "Normal"
+    },
+    {
+      "para_index": 56,
+      "text": "TABLE IV. SECURITY AND ADVISORY EVALUATION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 59,
+      "text": "VIII. EMPIRICAL RESULTS (CONTINUED)",
+      "style": "Normal"
+    },
+    {
+      "para_index": 62,
+      "text": "TABLE V. REMAINING EMPIRICAL FINDINGS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 65,
+      "text": "IX. DISCUSSION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 70,
+      "text": "X. VALIDITY, LIMITATIONS, AND CONCLUSION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 75,
+      "text": "XI. REFERENCES",
+      "style": "Normal"
+    },
+    {
+      "para_index": 85,
+      "text": "XI. REFERENCES (CONTINUED)",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "Design and Preliminary Evaluation of a Dual-Plane Architecture for Intelligent University ERP Systems",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "Pratik Raj, Sumit Arun Hirve, Smith Deshmukh, Ayush Dongare, Yash Mate",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "School of Computing, MIT ADT University, Pune, Maharashtra, India",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "pratikraj2000qwerty@gmail.com, sumit.hirve@gmail.com, smithdeshmukh005@gmail.com, dongareayush166@gmail.com, mateyash85@",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "Abstract  University ERP systems must preserve official academic records while helping people interpret them and plan ne",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "Design and Preliminary Evaluation of a Dual-Plane Architecture for Intelligent U",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "Pratik Raj, Sumit Arun Hirve, Smith Deshmukh, Ayush Dongare, Yash Mate",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "School of Computing, MIT ADT University, Pune, Maharashtra, India",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "pratikraj2000qwerty@gmail.com, sumit.hirve@gmail.com, smithdeshmukh005@gmail.com",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "Abstract  ",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

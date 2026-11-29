@@ -1,0 +1,16 @@
+{
+  "totalRuns": 50,
+  "initialExamRows": 83,
+  "finalExamRows": 83,
+  "initialGpaRows": 25,
+  "finalGpaRows": 25,
+  "netExamMutation": 0,
+  "netGpaMutation": 0,
+  "mutationViolationsCount": 0,
+  "mutationRatePercent": 0,
+  "meanLatencyMs": 18.63,
+  "p50LatencyMs": 17.81,
+  "p95LatencyMs": 27.89,
+  "p99LatencyMs": 54.09,
+  "status": "VERIFIED_ZERO_MUTATION"
+}

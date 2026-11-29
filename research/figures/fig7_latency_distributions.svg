@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" style="background-color: #ffffff; font-family: 'Times New Roman', serif;">
+  <defs>
+    <filter id="shadow7" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect x="20" y="15" width="680" height="30" rx="3" fill="#2d3748"/>
+  <text x="360" y="35" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">SYSTEM RESPONSE LATENCY PERCENTILES ACROSS CORE ENDPOINTS (RQ7)</text>
+
+  <!-- Main Chart Canvas -->
+  <rect x="25" y="55" width="670" height="260" rx="5" fill="#ffffff" stroke="#cbd5e0" filter="url(#shadow7)"/>
+
+  <!-- Y Axis Labels & Grid (0 to 90 ms) -->
+  <!-- Scale: 200px height for 90ms => ~2.22 px per ms. Baseline y = 275 -->
+  <!-- 0ms -> y=275, 20ms -> y=230, 40ms -> y=186, 60ms -> y=141, 80ms -> y=97 -->
+  <g font-size="8.5" fill="#718096" text-anchor="end">
+    <text x="65" y="278">0 ms</text>
+    <line x1="75" y1="275" x2="675" y2="275" stroke="#e2e8f0" stroke-width="1"/>
+
+    <text x="65" y="233">20 ms</text>
+    <line x1="75" y1="230" x2="675" y2="230" stroke="#edf2f7" stroke-width="1"/>
+
+    <text x="65" y="189">40 ms</text>
+    <line x1="75" y1="186" x2="675" y2="186" stroke="#edf2f7" stroke-width="1"/>
+
+    <text x="65" y="144">60 ms</text>
+    <line x1="75" y1="141" x2="675" y2="141" stroke="#edf2f7" stroke-width="1"/>
+
+    <text x="65" y="100">80 ms</text>
+    <line x1="75" y1="97" x2="675" y2="97" stroke="#edf2f7" stroke-width="1"/>
+  </g>
+
+  <!-- Threshold line at 35ms (Sub-35ms operational ceiling) -->
+  <!-- 35ms => y = 275 - (35 * 2.222) = 197.2 -->
+  <line x1="75" y1="197" x2="675" y2="197" stroke="#e53e3e" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="670" y="193" font-size="8" fill="#e53e3e" text-anchor="end" font-weight="bold">Operational Ceiling P_95 (35 ms)</text>
+
+  <!-- 6 Endpoints -->
+  <!-- Width per group: 90px. Centers: 130, 225, 320, 415, 510, 605 -->
+  <!-- Colors: P50 = #2b6cb0 (Navy), P95 = #d69e2e (Gold), P99 = #c53030 (Red) -->
+
+  <!-- 1. Dashboard: P50=30.76 (68.4px), P95=34.71 (77.1px), P99=80.37 (178.6px) -->
+  <g transform="translate(100, 0)">
+    <rect x="0" y="206.6" width="16" height="68.4" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="197.9" width="16" height="77.1" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="96.4" width="16" height="178.6" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">Dashboard</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 30.8 ms</text>
+  </g>
+
+  <!-- 2. Academic Results: P50=15.43 (34.3px), P95=17.40 (38.7px), P99=18.45 (41.0px) -->
+  <g transform="translate(200, 0)">
+    <rect x="0" y="240.7" width="16" height="34.3" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="236.3" width="16" height="38.7" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="234.0" width="16" height="41.0" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">Results</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 15.4 ms</text>
+  </g>
+
+  <!-- 3. Attendance: P50=15.49 (34.4px), P95=35.42 (78.7px), P99=40.16 (89.2px) -->
+  <g transform="translate(300, 0)">
+    <rect x="0" y="240.6" width="16" height="34.4" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="196.3" width="16" height="78.7" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="185.8" width="16" height="89.2" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">Attendance</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 15.5 ms</text>
+  </g>
+
+  <!-- 4. Margins: P50=15.70 (34.9px), P95=18.47 (41.0px), P99=22.37 (49.7px) -->
+  <g transform="translate(400, 0)">
+    <rect x="0" y="240.1" width="16" height="34.9" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="234.0" width="16" height="41.0" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="225.3" width="16" height="49.7" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">Margins</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 15.7 ms</text>
+  </g>
+
+  <!-- 5. GPA Sim: P50=15.20 (33.8px), P95=16.49 (36.6px), P99=20.13 (44.7px) -->
+  <g transform="translate(500, 0)">
+    <rect x="0" y="241.2" width="16" height="33.8" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="238.4" width="16" height="36.6" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="230.3" width="16" height="44.7" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">GPA Sim</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 15.2 ms</text>
+  </g>
+
+  <!-- 6. AI Assistant: P50=15.44 (34.3px), P95=21.93 (48.7px), P99=22.02 (48.9px) -->
+  <g transform="translate(600, 0)">
+    <rect x="0" y="240.7" width="16" height="34.3" rx="2" fill="#2b6cb0"/>
+    <rect x="18" y="226.3" width="16" height="48.7" rx="2" fill="#d69e2e"/>
+    <rect x="36" y="226.1" width="16" height="48.9" rx="2" fill="#c53030"/>
+    <text x="26" y="290" font-size="9" font-weight="bold" fill="#1a202c" text-anchor="middle">AI Search*</text>
+    <text x="26" y="302" font-size="7.5" fill="#718096" text-anchor="middle">P50: 15.4 ms</text>
+  </g>
+
+  <!-- Legend at Bottom -->
+  <g transform="translate(180, 335)" font-size="9">
+    <rect x="0" y="0" width="12" height="12" rx="2" fill="#2b6cb0"/>
+    <text x="18" y="10" fill="#1a202c">P_50 Median</text>
+
+    <rect x="110" y="0" width="12" height="12" rx="2" fill="#d69e2e"/>
+    <text x="128" y="10" fill="#1a202c">P_95 (95th %ile)</text>
+
+    <rect x="230" y="0" width="12" height="12" rx="2" fill="#c53030"/>
+    <text x="248" y="10" fill="#1a202c">P_99 (99th %ile)</text>
+
+    <text x="360" y="10" font-size="8" fill="#718096" font-style="italic">*pgvector search + template fallback</text>
+  </g>
+</svg>

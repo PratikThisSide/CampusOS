@@ -1,0 +1,24 @@
+
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#f8f9fa"/>
+  <rect x="50" y="50" width="300" height="300" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="200" y="80" font-family="Times New Roman" font-size="16" font-weight="bold" text-anchor="middle">Deterministic Plane</text>
+  <rect x="70" y="100" width="260" height="60" fill="#fff" stroke="#90caf9"/>
+  <text x="200" y="135" font-family="Times New Roman" font-size="14" text-anchor="middle">Authoritative Ledger (ACID)</text>
+  <rect x="70" y="180" width="260" height="60" fill="#fff" stroke="#90caf9"/>
+  <text x="200" y="215" font-family="Times New Roman" font-size="14" text-anchor="middle">Mathematical Engines</text>
+  <rect x="70" y="260" width="260" height="60" fill="#fff" stroke="#90caf9"/>
+  <text x="200" y="295" font-family="Times New Roman" font-size="14" text-anchor="middle">Intervention State Machine</text>
+
+  <rect x="450" y="50" width="300" height="300" fill="#f3e5f5" stroke="#8e24aa" stroke-width="2"/>
+  <text x="600" y="80" font-family="Times New Roman" font-size="16" font-weight="bold" text-anchor="middle">Advisory Plane</text>
+  <rect x="470" y="100" width="260" height="60" fill="#fff" stroke="#ce93d8"/>
+  <text x="600" y="135" font-family="Times New Roman" font-size="14" text-anchor="middle">Conversational Interface</text>
+  <rect x="470" y="180" width="260" height="60" fill="#fff" stroke="#ce93d8"/>
+  <text x="600" y="215" font-family="Times New Roman" font-size="14" text-anchor="middle">Pre-Retrieval Scoping</text>
+  <rect x="470" y="260" width="260" height="60" fill="#fff" stroke="#ce93d8"/>
+  <text x="600" y="295" font-family="Times New Roman" font-size="14" text-anchor="middle">Vector Search and Generation</text>
+
+  <line x1="350" y1="200" x2="450" y2="200" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="400" y="190" font-family="Times New Roman" font-size="12" text-anchor="middle">Read-Only</text>
+</svg>

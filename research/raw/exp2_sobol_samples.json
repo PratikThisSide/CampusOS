@@ -1,0 +1,47 @@
+{
+  "sampleSize": 10000,
+  "ranking": [
+    {
+      "factor": "PROGRESSION_STATUS",
+      "assignedWeight": 10,
+      "firstOrderSobol": 0.9737,
+      "totalOrderSobol": 0.9737,
+      "normalizedVarianceContribution": 19.17
+    },
+    {
+      "factor": "PERFORMANCE_DETERIORATION",
+      "assignedWeight": 10,
+      "firstOrderSobol": 0.9524,
+      "totalOrderSobol": 0.9587,
+      "normalizedVarianceContribution": 18.76
+    },
+    {
+      "factor": "CREDIT_PROGRESS",
+      "assignedWeight": 15,
+      "firstOrderSobol": 0.8909,
+      "totalOrderSobol": 0.8909,
+      "normalizedVarianceContribution": 17.54
+    },
+    {
+      "factor": "ACTIVE_BACKLOGS",
+      "assignedWeight": 20,
+      "firstOrderSobol": 0.852,
+      "totalOrderSobol": 0.852,
+      "normalizedVarianceContribution": 16.78
+    },
+    {
+      "factor": "SGPA_TRAJECTORY",
+      "assignedWeight": 20,
+      "firstOrderSobol": 0.7862,
+      "totalOrderSobol": 0.8077,
+      "normalizedVarianceContribution": 15.48
+    },
+    {
+      "factor": "CGPA_PERFORMANCE",
+      "assignedWeight": 25,
+      "firstOrderSobol": 0.6228,
+      "totalOrderSobol": 0.6228,
+      "normalizedVarianceContribution": 12.26
+    }
+  ]
+}

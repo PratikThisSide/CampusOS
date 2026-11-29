@@ -1,0 +1,18 @@
+package com.campus.erp.exam;
+
+public enum ExamStatus {
+    DRAFT,
+    SCHEDULED,
+    REGISTRATION_OPEN,
+    REGISTRATION_CLOSED,
+    ONGOING,
+    COMPLETED,
+    CALCULATED,
+    SUBMITTED,
+    UNDER_REVIEW,
+    APPROVED,
+    RESULT_PROCESSING,
+    PUBLISHED,
+    LOCKED,
+    CANCELLED
+}

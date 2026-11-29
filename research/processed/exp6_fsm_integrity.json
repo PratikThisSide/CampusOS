@@ -1,0 +1,14 @@
+{
+  "statesEvaluated": 9,
+  "rolesEvaluated": 3,
+  "totalPermutationsTested": 216,
+  "legalPermutationsCount": 29,
+  "illegalPermutationsCount": 187,
+  "enforcementMetrics": {
+    "invalidTransitionRejectionRatePercent": 100,
+    "legalTransitionSuccessRatePercent": 100,
+    "terminalStateImmutabilityPercent": 100,
+    "unauthorizedStudentEscalationRejectionPercent": 100
+  },
+  "status": "VERIFIED_FSM_INTEGRITY"
+}

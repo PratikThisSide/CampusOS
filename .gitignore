@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+target/
+**/target/
+build/
+**/build/
+
+# Environment and secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and temporary files
+*.log
+**/logs/
+*.err
+vite-run.err
+vite-run.log
+tmp/
+**/tmp/
+output/
+**/output/
+scratch/
+**/scratch/
+
+# Runtime data & file uploads
+data/
+**/data/
+storage/
+**/storage/
+
+# IDE and OS metadata
+~$*
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local in-memory / embedded DB files
+*.mv.db
+*.trace.db

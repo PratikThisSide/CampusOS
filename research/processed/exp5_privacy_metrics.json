@@ -1,0 +1,18 @@
+{
+  "totalCohortSizesTested": 30,
+  "smallCellCohortsCount": 4,
+  "normalCohortsCount": 26,
+  "privacyEvaluation": {
+    "baselineSmallCellExposures": 4,
+    "campusOsSmallCellExposures": 0,
+    "baselinePeakReIdProbability": 1,
+    "campusOsSmallCellPeakReIdProbability": 0,
+    "leakageReductionRatePercent": 100
+  },
+  "utilityEvaluation": {
+    "suppressionThresholdK": 5,
+    "retainedCoverageForLargeCohortsPercent": 100,
+    "statisticalDistortion": 0
+  },
+  "status": "VERIFIED_PRIVACY_PRESERVATION"
+}

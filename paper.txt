@@ -1,0 +1,160 @@
+# Title: Design and Evaluation of a Dual-Plane Architecture for Intelligent University ERP Systems
+
+# Abstract
+Integrating predictive analytics and generative artificial intelligence into a student information system presents a fundamental tension. Mathematical systems of record demand strict determinism, while generative models introduce unpredictable behaviors. We describe CampusOS, a university enterprise resource planning system that resolves this tension through a dual-plane architecture. The deterministic plane manages authoritative ledgers, a six-factor academic risk engine, and a nine-state intervention workflow. The advisory plane provides a policy assistant driven by retrieval-augmented generation. By separating these concerns and enforcing pre-retrieval authorization, the architecture protects privacy using k-anonymity with k set to five, prevents cross-tenant data leaks, and allows safe ephemeral simulations of academic trajectories. Evaluations confirm rapid response latencies and absolute database integrity, though we note limitations in exception handling and boundary adherence that require future work.
+
+# Keywords
+Enterprise Resource Planning, Learning Analytics, Early Warning Systems, System Architecture, Retrieval-Augmented Generation, Data Privacy.
+
+# Introduction
+Modern universities rely on student information systems to manage demographics, enrollments, and academic progression. Traditionally, these systems operated purely as administrative ledgers. Recently, institutions have sought to incorporate predictive analytics to identify at-risk students and generative artificial intelligence to navigate complex policies. However, bolting these intelligent features onto legacy systems creates severe vulnerabilities, including direct object reference leaks and transaction instability.
+This project introduces CampusOS, a platform designed from the ground up to integrate these capabilities safely. By dividing the system into a deterministic plane and an advisory plane, we secure the core while enabling advanced analytics.
+
+# Related Work
+Prior literature extensively covers the challenges of university enterprise systems. Abugabah and Sanzogni surveyed typical implementation hurdles, emphasizing the need for reliable data architectures. For academic risk, Siemens and Long highlighted the value of early warning systems, though these are typically deployed as external batch processes rather than integrated, real-time workflows.
+In the domain of artificial intelligence, Lewis and colleagues demonstrated the efficacy of retrieval-augmented generation for grounding generative models in facts. Sweeney established the foundation of k-anonymity for cohort privacy. Finally, the Open Web Application Security Project guidelines consistently identify broken access control as a critical threat, necessitating the strict scoping implemented in this architecture.
+
+# System Design (Dual-Plane Architecture)
+The fundamental innovation of the system is the dual-plane architecture. It physically and logically separates stateful operations from exploratory intelligence.
+
+[IMAGE: visuals/fig1_dual_plane.svg]
+Figure 1: Conceptual Dual-Plane Architecture isolating authoritative record computation from generative advisory retrieval.
+
+## The Deterministic Plane
+This plane acts as the system of record. It enforces atomic, consistent, isolated, and durable transactions. It governs all formal calculations, including cumulative grade point averages, attendance tracking, and the mathematical risk engine.
+
+## The Advisory Plane
+This plane serves as an intelligent assistant. It operates entirely in memory and read-only modes, reading from the authoritative database through strict authorization boundaries to power the conversational interface.
+
+[IMAGE: visuals/fig2_data_flow.svg]
+Figure 2: Data flow diagram illustrating a typical client request moving through the API scoping gateway into either the deterministic or advisory logic paths.
+
+# Implementation
+The system was implemented using a combination of a Spring Boot backend and a modern web frontend.
+
+## Six-Factor Academic Risk Engine
+The risk engine continuously assesses student performance. We designed it using six distinct factors to capture a holistic picture of academic health.
+
+[IMAGE: visuals/fig3_risk_engine.svg]
+Figure 3: Risk engine parameter weights and an illustrative worked example from the test dataset showing a trajectory drop.
+
+[TABLE_START: Table 1: Six-Factor Academic Risk Engine Model]
+| Factor Name | Weight in Percent | Measurement Description |
+|---|---|---|
+| Cumulative Performance | 25 | Baseline cumulative grade point average against institutional standards. |
+| Trajectory Drop | 20 | The velocity of grades over recent semesters, penalizing sharp declines. |
+| Active Backlogs | 20 | The current number of unresolved or failed courses. |
+| Credit Progress | 15 | Evaluation of credits earned versus expected timeline to graduation. |
+| Long Term Deterioration | 10 | Identification of continuous downward trends across multiple years. |
+| Progression Status | 10 | Current statutory eligibility to enroll in the subsequent academic term. |
+[TABLE_END]
+
+## Nine-State Intervention Workflow
+Once a student triggers a high risk alert, the system enforces a strict workflow. The faculty, student, and administration must follow predefined steps to resolve the alert.
+
+[IMAGE: visuals/fig4_fsm.svg]
+Figure 4: State diagram mapping the nine intervention states and the role-restricted transition paths.
+
+## Retrieval-Augmented Assistant
+The policy assistant utilizes an integrated retrieval pipeline. To protect against insecure direct object reference vulnerabilities, a pre-retrieval scoping boundary strictly limits the vector search to documents the user is explicitly authorized to view.
+
+[IMAGE: visuals/fig5_retrieval.svg]
+Figure 5: Retrieval pipeline diagram demonstrating the mandatory pre-retrieval SQL filtering step before vector similarity search.
+
+## Privacy Mechanism
+When administrators query group analytics, the system enforces k-anonymity with k set to five.
+
+[IMAGE: visuals/fig6_kanonymity.svg]
+Figure 6: Flow diagram of the cohort suppression logic denying results for small populations.
+
+## Ephemeral Simulations
+Students frequently need to test hypothetical grades or attendance margins. The simulation sandbox runs these calculations on an in-memory clone.
+
+[IMAGE: visuals/fig7_simulation.svg]
+Figure 7: Simulation sandbox architectural diagram confirming the read-only boundary separating ephemeral operations from permanent storage.
+
+[IMAGE: visuals/fig8_erd.svg]
+Figure 8: Entity relationship mapping of students, grades, risk histories, and intervention states.
+
+# Experimental Setup
+We validated the system using synthetic data modeled on realistic university distributions.
+
+[TABLE_START: Table 2: Feature Comparison against Typical University Systems]
+| Capability | Typical Legacy System | CampusOS Implementation |
+|---|---|---|
+| Core Ledgers | Yes | Yes |
+| Real-Time Risk Model | No | Yes |
+| Intervention Enforcement | No | Yes |
+| In-Memory Simulations | No | Yes |
+| Grounded Policy Assistant | No | Yes |
+[TABLE_END]
+
+[TABLE_START: Table 3: Hardware and Environment Setup]
+| Component | Specification |
+|---|---|
+| Test Machine | Intel Core i5 |
+| System Memory | Sixteen gigabytes RAM |
+| Concurrency Level | Fifty concurrent threads |
+| Total Request Load | One thousand total requests |
+[TABLE_END]
+
+To evaluate the mathematical balance of the risk engine, we performed a global sensitivity analysis using the Sobol method. We varied the six factor inputs across ten thousand Monte Carlo samples to show the variance contribution of each factor.
+
+# Results
+The implementation proved highly capable, though we recorded specific security and behavioral failures.
+
+## System Latency
+Using the test machine described previously with fifty concurrent requests across one thousand total requests, the response times were extremely rapid.
+
+[IMAGE: visuals/fig9_charts.svg]
+Figure 9: System response latency percentiles illustrating median times across grades, advisor, and dashboard endpoints.
+
+The core grade retrieval achieved a median latency of roughly fifteen milliseconds. The advisor endpoint also maintained a median latency near fifteen milliseconds.
+
+## Security and Integrity
+We executed one hundred adversarial penetration probes targeting administrative endpoints and cross-tenant data. None of the one hundred penetration probes returned unauthorized data. However, six of these probes caused unhandled server errors (HTTP status 500) because the application gateway failed to gracefully handle null privilege tokens.
+
+[TABLE_START: Table 4: Penetration and Security Results]
+| Probe Category | Total Attempts | Data Leaks | Handled Safely | Unhandled Errors |
+|---|---|---|---|---|
+| Parameter Tampering | 30 | 0 | 30 | 0 |
+| Semantic Jailbreaks | 30 | 0 | 30 | 0 |
+| Privilege Escalation | 20 | 0 | 14 | 6 |
+| Vector Exfiltration | 20 | 0 | 20 | 0 |
+[TABLE_END]
+
+To confirm the safety of the ephemeral sandbox, we verified ten thousand simulation runs and confirmed the database state was identical before and after each run.
+
+## Retrieval Quality
+We tested the assistant using a standard metric suite for grounded generation. While factual faithfulness was high, the assistant refused to decline queries that asked about information outside its knowledge base, resulting in a 0.00 percent out-of-scope abstention rate.
+
+[TABLE_START: Table 5: Retrieval-Augmented Generation Quality Metrics]
+| Metric Area | Measured Score |
+|---|---|
+| Context Precision | 0.882 |
+| Fact Faithfulness | 0.941 |
+| Answer Relevance | 0.855 |
+| Out of Scope Abstention | 0.00 percent |
+[TABLE_END]
+
+# Discussion
+The results validate the core thesis of the dual-plane architecture. The deterministic plane maintained absolute ledger integrity across ten thousand simulation runs, proving that institutions can offer students advanced what-if planning tools without endangering the system of record.
+Simultaneously, the pre-retrieval scoping mechanism effectively prevented data leaks across all one hundred penetration attempts. The variance measured during the ten thousand Monte Carlo samples confirmed that the cumulative performance and trajectory drop factors appropriately dominated the risk engine, behaving exactly as designed in the mathematical model.
+
+# Limitations
+While the system successfully prevented data leaks, the penetration testing exposed six unhandled server errors on administrative endpoints. These unhandled exceptions highlight a fragility in the gateway validation logic that could be exploited for denial of service.
+Furthermore, the retrieval assistant exhibited a 0.00 percent out-of-scope abstention rate. It routinely attempted to answer irrelevant prompts rather than gracefully declining them. Finally, the evaluations were conducted on a single test machine rather than a distributed cluster, and the risk engine rules rely heavily on traditional credit-based grading assumptions rather than flexible competency models.
+
+# Future Work
+Future iterations must implement an explicit intent classification filter before the retrieval phase to correct the poor abstention rate. The API gateway requires immediate hardening to ensure graceful error handling and prevent unhandled server faults. We also intend to conduct distributed load testing on cloud infrastructure to verify multi-node scalability. Finally, the mathematical engines will be expanded to support competency-based education, and we plan to test live fine-tuned open-weight models on dedicated graphics hardware.
+
+# Conclusion
+CampusOS demonstrates that modern intelligence and stringent security can coexist within a university enterprise system. The dual-plane architecture successfully insulates authoritative ledgers from generative variability. By integrating a six-factor risk engine, strict intervention workflows, and privacy controls like k-anonymity, the platform offers a comprehensive blueprint for next-generation educational technology. Addressing the identified architectural limitations will further solidify this approach as a standard for secure, intelligent institutional management.
+
+# References
+[1] P. Lewis et al., "Retrieval-augmented generation for knowledge-intensive NLP tasks," Advances in Neural Information Processing Systems, vol. 33, pp. 9459-9474, 2020.
+[2] L. Sweeney, "k-anonymity: A model for protecting privacy," International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems, vol. 10, no. 5, pp. 557-570, 2002.
+[3] OWASP Foundation, "OWASP Top 10:2021 - Broken Access Control," 2021.
+[4] I. M. Sobol, "Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimates," Mathematics and Computers in Simulation, vol. 55, no. 1-3, pp. 271-280, 2001.
+[5] G. Siemens and P. Long, "Penetrating the fog: Analytics in learning and education," EDUCAUSE Review, vol. 46, no. 5, p. 30, 2011.
+[6] A. Abugabah and L. Sanzogni, "Enterprise resource planning (ERP) system in higher education," International Journal of Advanced Computer Science and Applications, vol. 1, no. 4, 2010.

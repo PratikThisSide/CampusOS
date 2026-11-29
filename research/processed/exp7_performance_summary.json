@@ -1,0 +1,95 @@
+{
+  "systemEnvironment": {
+    "operatingSystem": "Microsoft Windows 11 Enterprise",
+    "javaVirtualMachine": "OpenJDK Runtime Environment 21 / 17 (Spring Boot 3.4.1)",
+    "databaseEngine": "PostgreSQL 18.4 (pgvector enabled, Port 5433)",
+    "connectionPool": "HikariCP (Max 10 connections)",
+    "serverPort": 8088
+  },
+  "benchmarks": [
+    {
+      "endpointName": "Student Dashboard",
+      "httpMethod": "GET",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 16.32,
+      "p50LatencyMs": 30.76,
+      "meanLatencyMs": 31.42,
+      "p95LatencyMs": 34.71,
+      "p99LatencyMs": 80.37,
+      "maxLatencyMs": 80.37,
+      "estimatedThroughputReqSec": 31.8
+    },
+    {
+      "endpointName": "Academic Results",
+      "httpMethod": "GET",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 4.25,
+      "p50LatencyMs": 15.43,
+      "meanLatencyMs": 14.93,
+      "p95LatencyMs": 17.4,
+      "p99LatencyMs": 18.45,
+      "maxLatencyMs": 18.45,
+      "estimatedThroughputReqSec": 67
+    },
+    {
+      "endpointName": "Attendance Breakdown",
+      "httpMethod": "GET",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 10.92,
+      "p50LatencyMs": 15.49,
+      "meanLatencyMs": 17.41,
+      "p95LatencyMs": 35.42,
+      "p99LatencyMs": 40.16,
+      "maxLatencyMs": 40.16,
+      "estimatedThroughputReqSec": 57.4
+    },
+    {
+      "endpointName": "Attendance Margins",
+      "httpMethod": "GET",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 8.53,
+      "p50LatencyMs": 15.7,
+      "meanLatencyMs": 15.38,
+      "p95LatencyMs": 18.47,
+      "p99LatencyMs": 22.37,
+      "maxLatencyMs": 22.37,
+      "estimatedThroughputReqSec": 65
+    },
+    {
+      "endpointName": "GPA Simulation",
+      "httpMethod": "POST",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 9.96,
+      "p50LatencyMs": 15.2,
+      "meanLatencyMs": 15.21,
+      "p95LatencyMs": 16.49,
+      "p99LatencyMs": 20.13,
+      "maxLatencyMs": 20.13,
+      "estimatedThroughputReqSec": 65.8
+    },
+    {
+      "endpointName": "Grounded AI Assistant",
+      "httpMethod": "POST",
+      "totalTrials": 25,
+      "successfulTrials": 25,
+      "errors": 0,
+      "minLatencyMs": 9.57,
+      "p50LatencyMs": 15.44,
+      "meanLatencyMs": 14.99,
+      "p95LatencyMs": 21.93,
+      "p99LatencyMs": 22.02,
+      "maxLatencyMs": 22.02,
+      "estimatedThroughputReqSec": 66.7
+    }
+  ]
+}

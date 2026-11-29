@@ -1,0 +1,32 @@
+
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="400" y="30" font-family="Times New Roman" font-size="16" font-weight="bold" text-anchor="middle">System Response Latency Percentiles (Milliseconds)</text>
+  
+  <line x1="100" y1="350" x2="700" y2="350" stroke="#333" stroke-width="2"/>
+  <line x1="100" y1="50" x2="100" y2="350" stroke="#333" stroke-width="2"/>
+  
+  <!-- Y axis labels -->
+  <text x="80" y="350" font-family="Times New Roman" font-size="12" text-anchor="end">0</text>
+  <text x="80" y="275" font-family="Times New Roman" font-size="12" text-anchor="end">10</text>
+  <text x="80" y="200" font-family="Times New Roman" font-size="12" text-anchor="end">20</text>
+  <text x="80" y="125" font-family="Times New Roman" font-size="12" text-anchor="end">30</text>
+  <text x="80" y="50" font-family="Times New Roman" font-size="12" text-anchor="end">40</text>
+
+  <!-- Bars -->
+  <!-- Results P50: 15.43 -->
+  <rect x="150" y="234" width="80" height="116" fill="#1976d2"/>
+  <text x="190" y="370" font-family="Times New Roman" font-size="12" text-anchor="middle">Grades P50</text>
+
+  <!-- Advisory P50: 15.44 -->
+  <rect x="300" y="234" width="80" height="116" fill="#1976d2"/>
+  <text x="340" y="370" font-family="Times New Roman" font-size="12" text-anchor="middle">Advisor P50</text>
+
+  <!-- Margins P50: 15.70 -->
+  <rect x="450" y="232" width="80" height="118" fill="#1976d2"/>
+  <text x="490" y="370" font-family="Times New Roman" font-size="12" text-anchor="middle">Attendance P50</text>
+
+  <!-- Dashboard P50: 30.76 -->
+  <rect x="600" y="119" width="80" height="231" fill="#f57c00"/>
+  <text x="640" y="370" font-family="Times New Roman" font-size="12" text-anchor="middle">Dashboard P50</text>
+</svg>

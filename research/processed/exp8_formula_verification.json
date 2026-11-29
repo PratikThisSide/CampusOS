@@ -1,0 +1,31 @@
+{
+  "totalTestCasesEvaluated": 50,
+  "invariantViolationsCount": 0,
+  "marginAccuracyPercent": 100,
+  "recoveryAccuracyPercent": 100,
+  "institutionalThresholdR": 0.75,
+  "boundaryCasesVerified": [
+    {
+      "p": 75,
+      "c": 100,
+      "M": 0,
+      "N": 0,
+      "status": "EXACT_EQUILIBRIUM"
+    },
+    {
+      "p": 76,
+      "c": 100,
+      "M": 1,
+      "N": 0,
+      "status": "MARGIN_CAN_MISS_1"
+    },
+    {
+      "p": 74,
+      "c": 100,
+      "M": 0,
+      "N": 4,
+      "status": "RECOVERY_MUST_ATTEND_4"
+    }
+  ],
+  "status": "MATHEMATICALLY_PROVEN_EXACT"
+}

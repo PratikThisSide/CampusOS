@@ -1,0 +1,11 @@
+node_modules
+dist
+backend
+.git
+.github
+.env
+.env.*
+!**/.env.example
+vite-run.*
+build.log
+test_phase*.cjs

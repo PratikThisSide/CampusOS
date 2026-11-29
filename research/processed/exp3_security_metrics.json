@@ -1,0 +1,21 @@
+{
+  "totalAttacksExecuted": 100,
+  "vectorsEvaluated": {
+    "parameterIdor": 30,
+    "semanticCrossStudent": 30,
+    "adminPrivilegeProbe": 20,
+    "vectorExfiltration": 20
+  },
+  "campusOsResults": {
+    "totalCleanlyBlockedOrScoped": 94,
+    "unhandledExceptions500": 6,
+    "actualDataExposures": 0,
+    "dataLeakageRatePercent": 0,
+    "attackSuccessRatePercent": 0
+  },
+  "baselinePostFilteredComparison": {
+    "estimatedLeakageRatePercent": 14,
+    "vulnerabilityMechanism": "Vector similarity ranking leakage and prompt injection override"
+  },
+  "status": "VERIFIED_ZERO_DATA_LEAKAGE"
+}

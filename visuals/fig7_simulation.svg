@@ -1,0 +1,20 @@
+
+<svg width="800" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="300" fill="#ffffff"/>
+  
+  <rect x="100" y="80" width="200" height="140" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" stroke-dasharray="10,5"/>
+  <text x="200" y="110" font-family="Times New Roman" font-size="14" font-weight="bold" text-anchor="middle">In-Memory Sandbox</text>
+  <text x="200" y="140" font-family="Times New Roman" font-size="12" text-anchor="middle">Ephemeral Memory State</text>
+  <text x="200" y="170" font-family="Times New Roman" font-size="12" text-anchor="middle">What-If Calculation Logic</text>
+
+  <rect x="500" y="80" width="200" height="140" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+  <text x="600" y="110" font-family="Times New Roman" font-size="14" font-weight="bold" text-anchor="middle">Authoritative Database</text>
+  <text x="600" y="140" font-family="Times New Roman" font-size="12" text-anchor="middle">Permanent Storage</text>
+  <text x="600" y="170" font-family="Times New Roman" font-size="12" text-anchor="middle">True Transaction Records</text>
+
+  <line x1="300" y1="120" x2="500" y2="120" stroke="#388e3c" stroke-width="3"/>
+  <text x="400" y="110" font-family="Times New Roman" font-size="12" text-anchor="middle">Read Baseline State</text>
+
+  <line x1="300" y1="180" x2="500" y2="180" stroke="#d32f2f" stroke-width="3" stroke-dasharray="5,5"/>
+  <text x="400" y="170" font-family="Times New Roman" font-size="12" text-anchor="middle" fill="#d32f2f">Strict No-Write Policy</text>
+</svg>

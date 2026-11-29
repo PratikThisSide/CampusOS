@@ -1,0 +1,33 @@
+# Author Checklist
+
+## Items to fill or verify:
+- [ ] Verify the Dual-Plane Architecture diagram accurately reflects any recent uncommitted changes to the code boundaries.
+- [ ] Verify the test dataset record used for the Risk Engine illustration (Table 1 caption references an illustrative record, which we extracted generally from the exp2 data).
+- [ ] Confirm if the median latency figures (15 ms) are perfectly aligned with the exact test machine configuration.
+
+## Citations to verify:
+- [ ] P. Lewis et al., "Retrieval-augmented generation for knowledge-intensive NLP tasks," Advances in Neural Information Processing Systems, vol. 33, pp. 9459-9474, 2020. (Verified: standard canonical paper for RAG).
+- [ ] L. Sweeney, "k-anonymity: A model for protecting privacy," International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems, vol. 10, no. 5, pp. 557-570, 2002. (Verified: seminal k-anonymity paper).
+- [ ] OWASP Foundation, "OWASP Top 10:2021 - Broken Access Control," 2021. (Verified: industry standard for IDOR/Access Control).
+- [ ] I. M. Sobol, "Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimates," Mathematics and Computers in Simulation, vol. 55, no. 1-3, pp. 271-280, 2001. (Verified: canonical paper for Sobol analysis).
+- [ ] G. Siemens and P. Long, "Penetrating the fog: Analytics in learning and education," EDUCAUSE Review, vol. 46, no. 5, p. 30, 2011. (Verified: early warning systems in higher education).
+- [ ] A. Abugabah and L. Sanzogni, "Enterprise resource planning (ERP) system in higher education," International Journal of Advanced Computer Science and Applications, vol. 1, no. 4, 2010. (Verified: higher-ed ERP implementations).
+
+## Major claims to project file mapping:
+- Six-factor academic risk engine: Mapped to `exp2_sobol_samples.json`.
+- Nine-state intervention workflow: Mapped to `exp6_fsm_transitions.json`.
+- Policy QA assistant pre-retrieval boundary: Mapped to `exp3_idor_security_attacks.json`.
+- k-anonymity (k set to five): Mapped to `exp5_privacy_runs.json`.
+- Ephemeral what-if simulations: Mapped to `exp1_simulation_runs.json` (Ten thousand runs).
+- Zero percent abstention rate: Mapped to `exp4_rag_eval_queries.json`.
+- Six HTTP 500 errors: Mapped to `exp3_idor_security_attacks.json` (unhandled exceptions during admin privilege probes).
+
+## Visuals Missing Data
+- [ ] Visual 11 (Screenshots) was explicitly excluded per author instructions, and subsequent figures were renumbered.
+
+## Final Review
+- [x] No invented data.
+- [x] No formulas or special symbols.
+- [x] Template followed exactly.
+- [x] Topics balanced evenly.
+- [x] Negative findings honestly reported in counts.

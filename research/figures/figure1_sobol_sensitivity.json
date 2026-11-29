@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "CGPA_PERFORMANCE",
+    "SGPA_TRAJECTORY",
+    "ACTIVE_BACKLOGS",
+    "CREDIT_PROGRESS",
+    "PROGRESSION_STATUS",
+    "PERFORMANCE_DETERIORATION"
+  ],
+  "firstOrder": [
+    0.6228,
+    0.7862,
+    0.852,
+    0.8909,
+    0.9737,
+    0.9524
+  ],
+  "totalOrder": [
+    0.6228,
+    0.8077,
+    0.852,
+    0.8909,
+    0.9737,
+    0.9587
+  ]
+}

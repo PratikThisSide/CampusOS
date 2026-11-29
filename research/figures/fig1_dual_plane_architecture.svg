@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" style="background-color: #ffffff; font-family: 'Times New Roman', serif;">
+  <defs>
+    <filter id="shadow1" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#c53030"/>
+    </marker>
+  </defs>
+
+  <!-- Title Banner -->
+  <rect x="20" y="15" width="680" height="35" rx="4" fill="#2d3748"/>
+  <text x="360" y="38" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">CAMPUSOS DUAL-PLANE ARCHITECTURAL TOPOLOGY</text>
+
+  <!-- Plane 1: Deterministic Core -->
+  <rect x="25" y="65" width="310" height="235" rx="6" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="2" filter="url(#shadow1)"/>
+  <rect x="25" y="65" width="310" height="30" rx="4" fill="#2b6cb0"/>
+  <text x="180" y="85" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">PLANE 1: DETERMINISTIC CORE</text>
+  
+  <!-- Content Plane 1 -->
+  <g font-size="11" fill="#1a202c">
+    <rect x="35" y="105" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="121" font-weight="bold">Authoritative SGPA/CGPA Engine</text>
+    <text x="235" y="121" fill="#718096" font-style="italic">Exact Eq. (1)</text>
+
+    <rect x="35" y="135" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="151" font-weight="bold">Ephemeral What-If Simulator</text>
+    <text x="240" y="151" fill="#2b6cb0" font-weight="bold">MER = 0.00%</text>
+
+    <rect x="35" y="165" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="181" font-weight="bold">Closed-Form Attendance Margins</text>
+    <text x="245" y="181" fill="#718096" font-style="italic">Eqs. (4)-(5)</text>
+
+    <rect x="35" y="195" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="211" font-weight="bold">6-Factor Risk Scoring Engine</text>
+    <text x="245" y="211" fill="#718096" font-style="italic">TFR = 80.9%</text>
+
+    <rect x="35" y="225" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="241" font-weight="bold">k-Anonymous Peer Benchmarking</text>
+    <text x="250" y="241" fill="#2b6cb0" font-weight="bold">k &gt;= 5</text>
+
+    <rect x="35" y="255" width="290" height="24" rx="3" fill="#ffffff" stroke="#bee3f8"/>
+    <text x="45" y="271" font-weight="bold">9-State Intervention FSM Lifecycle</text>
+    <text x="235" y="271" fill="#2b6cb0" font-weight="bold">ITRR = 100%</text>
+  </g>
+
+  <!-- Security Boundary Barrier (Center) -->
+  <rect x="345" y="65" width="30" height="235" rx="3" fill="#fff5f5" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text transform="rotate(-90 360 182)" x="360" y="186" font-size="11" font-weight="bold" fill="#c53030" text-anchor="middle" letter-spacing="1.5">SECURITY BOUNDARY</text>
+
+  <!-- Plane 2: Advisory Intelligence -->
+  <rect x="385" y="65" width="310" height="235" rx="6" fill="#f0fff4" stroke="#276749" stroke-width="2" filter="url(#shadow1)"/>
+  <rect x="385" y="65" width="310" height="30" rx="4" fill="#276749"/>
+  <text x="540" y="85" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">PLANE 2: ADVISORY INTELLIGENCE</text>
+
+  <!-- Content Plane 2 -->
+  <g font-size="11" fill="#1a202c">
+    <rect x="395" y="105" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="121" font-weight="bold">Tenant-Scoped Semantic Filtering</text>
+    <text x="610" y="121" fill="#276749" font-weight="bold">ILR = 0.00%</text>
+
+    <rect x="395" y="135" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="151" font-weight="bold">Cosine-Constrained Vector Search</text>
+    <text x="615" y="151" fill="#718096" font-style="italic">Top-K = 5</text>
+
+    <rect x="395" y="165" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="181" font-weight="bold">Institutional Citation Grounding</text>
+    <text x="615" y="181" fill="#276749" font-weight="bold">F_cite = 0.941</text>
+
+    <rect x="395" y="195" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="211" font-weight="bold">Deterministic Template Fallback</text>
+    <text x="605" y="211" fill="#718096" font-style="italic">Offline Ollama</text>
+
+    <rect x="395" y="225" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="241" font-weight="bold">PII Masking &amp; Identity Scoping</text>
+    <text x="615" y="241" fill="#276749" font-weight="bold">RBAC Enforced</text>
+
+    <rect x="395" y="255" width="290" height="24" rx="3" fill="#ffffff" stroke="#c6f6d5"/>
+    <text x="405" y="271" font-weight="bold">Zero Direct Ledger Mutation</text>
+    <text x="610" y="271" fill="#c53030" font-weight="bold">Read-Only</text>
+  </g>
+
+  <!-- Database Layer Below -->
+  <line x1="180" y1="300" x2="180" y2="325" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="300" x2="540" y2="325" stroke="#276749" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- DB 1: Authoritative PostgreSQL -->
+  <rect x="50" y="325" width="260" height="55" rx="5" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="180" y="347" font-size="12" font-weight="bold" fill="#2d3748" text-anchor="middle">Authoritative Relational Database</text>
+  <text x="180" y="365" font-size="10" fill="#718096" text-anchor="middle">PostgreSQL 18.4 (ACID Immutable Records)</text>
+
+  <!-- DB 2: Vector Embeddings -->
+  <rect x="410" y="325" width="260" height="55" rx="5" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="540" y="347" font-size="12" font-weight="bold" fill="#2d3748" text-anchor="middle">Vectorized Knowledge Repository</text>
+  <text x="540" y="365" font-size="10" fill="#718096" text-anchor="middle">pgvector Embeddings (Syllabi &amp; Policies)</text>
+
+  <!-- Cross-Plane Mutation Prohibition Edge -->
+  <path d="M 540 325 C 540 310, 315 315, 310 335" fill="none" stroke="#c53030" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="375" y="318" font-size="9" font-weight="bold" fill="#c53030" text-anchor="middle">NO DIRECT WRITE</text>
+</svg>

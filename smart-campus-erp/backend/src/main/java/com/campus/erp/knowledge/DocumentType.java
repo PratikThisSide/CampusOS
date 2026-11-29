@@ -1,0 +1,12 @@
+package com.campus.erp.knowledge;
+
+public enum DocumentType {
+    ACADEMIC_REGULATION,
+    ATTENDANCE_POLICY,
+    EXAMINATION_POLICY,
+    ADMINISTRATIVE_NOTICE,
+    SCHOLARSHIP_POLICY,
+    RESEARCH_POLICY,
+    ACADEMIC_CALENDAR,
+    OTHER
+}
