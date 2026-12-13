@@ -4,23 +4,29 @@ import com.campus.erp.academic.AcademicTermRepository;
 import com.campus.erp.attendance.AttendanceRecordRepository;
 import com.campus.erp.attendance.AttendanceSessionRepository;
 import com.campus.erp.seed.DemoAttendanceSeeder;
+import com.campus.erp.seed.MitUniversityDataSeeder;
 import com.campus.erp.student.StudentRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.DefaultApplicationArguments;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-@SpringBootTest(properties = "campus.demo-seed-enabled=true")
+@SpringBootTest(properties = {
+    "campus.demo-seed-enabled=true",
+    "spring.datasource.url=jdbc:h2:mem:demo-attendance-seeder-test;DB_CLOSE_DELAY=-1"
+})
 @ActiveProfiles({"test", "demo"})
 class DemoAttendanceSeederTests {
 
     @Autowired private DemoAttendanceSeeder seeder;
+    @MockitoBean private MitUniversityDataSeeder universityDataSeeder;
     @Autowired private AttendanceSessionRepository sessionRepository;
     @Autowired private AttendanceRecordRepository recordRepository;
     @Autowired private StudentRepository studentRepository;

@@ -73,6 +73,10 @@ function removeComments(sql) {
     .replace(/--[^\r\n]*/g, ' ')
 }
 
+function normalizeNewlines(text) {
+  return text.replace(/\r\n?/g, '\n')
+}
+
 function firstKeyword(statement) {
   const stripped = removeComments(statement).trimStart()
   return stripped.match(/^[A-Za-z]+/)?.[0]?.toUpperCase() ?? ''
@@ -84,7 +88,7 @@ function containsMutation(statement) {
 }
 
 function cleanMigration(sql, fileName) {
-  const statements = splitStatements(sql)
+  const statements = splitStatements(normalizeNewlines(sql))
   const retained = []
   let removed = 0
 
@@ -116,7 +120,7 @@ for (const fileName of sourceFiles) {
   if (checkOnly) {
     let current
     try { current = await readFile(outputPath, 'utf8') } catch { current = null }
-    if (current !== result.sql) {
+    if (current === null || normalizeNewlines(current) !== result.sql) {
       stale = true
       process.stdout.write(`stale ${fileName}\n`)
     }

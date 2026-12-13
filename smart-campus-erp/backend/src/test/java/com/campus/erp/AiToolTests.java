@@ -113,8 +113,8 @@ class AiToolTests {
     // ---- Tool Registry ----
 
     @Test
-    void registry_containsTwoTools() {
-        assertEquals(37, toolRegistry.all().size());
+    void registry_containsExpectedTools() {
+        assertEquals(38, toolRegistry.all().size());
         assertTrue(toolRegistry.get("getMyAttendance").isPresent());
         assertTrue(toolRegistry.get("getInstitutionalPolicy").isPresent());
         assertTrue(toolRegistry.get("getAtRiskStudents").isPresent());
