@@ -77,7 +77,7 @@ public class PostgresPgVectorRagIntegrationTest {
 
         lenient().when(embeddingService.isAvailable()).thenReturn(true);
         lenient().when(embeddingService.getName()).thenReturn("gemini");
-        lenient().when(embeddingService.embed(anyString())).thenAnswer(inv -> {
+        lenient().when(embeddingService.embedQuery(anyString())).thenAnswer(inv -> {
             String q = inv.getArgument(0);
             if (q == null || q.isBlank()) {
                 return EmbeddingProvider.EmbeddingResult.failure("Empty query text");
@@ -121,8 +121,8 @@ public class PostgresPgVectorRagIntegrationTest {
         } catch (com.fasterxml.jackson.core.JsonProcessingException e) {
             throw new IllegalStateException("Could not encode test embedding", e);
         }
-        chunk.setEmbeddingModel("test-vector");
-        chunk.setEmbeddingProvider("test");
+        chunk.setEmbeddingModel(embeddingProperties.getModel());
+        chunk.setEmbeddingProvider("gemini");
         chunk.setEmbeddingDimension(unitVector.length);
         chunkRepository.saveAndFlush(chunk);
 

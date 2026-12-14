@@ -270,13 +270,11 @@ public class AttendanceImportServiceImpl implements AttendanceImportService {
 
     @Override
     @Transactional(readOnly = true)
-    public List<AttendanceConflictDTO> getImportConflicts(UUID importId, Pageable pageable) {
+    public Page<AttendanceConflictDTO> getImportConflicts(UUID importId, Pageable pageable) {
         checkImportOwner(importRepo.findById(importId)
                 .orElseThrow(() -> new ResourceNotFoundException("Import not found")));
-        return conflictRepo.findByImportRecord_AttendanceImport_Id(importId)
-            .stream()
-            .map(AttendanceConflictDTO::from)
-            .collect(Collectors.toList());
+        return conflictRepo.findByImportRecord_AttendanceImport_IdOrderByCreatedAtDesc(importId, pageable)
+            .map(AttendanceConflictDTO::from);
     }
 
     @Override
