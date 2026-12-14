@@ -2,11 +2,11 @@ package com.campus.erp.attendance;
 
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
-import java.util.List;
 import java.util.UUID;
 
 public interface AttendanceConflictRepository extends JpaRepository<AttendanceConflict, UUID> {
@@ -20,5 +20,9 @@ public interface AttendanceConflictRepository extends JpaRepository<AttendanceCo
 
     long countByImportRecord_AttendanceImport_IdAndResolution(UUID importId, ConflictResolution resolution);
 
-    List<AttendanceConflict> findByImportRecord_AttendanceImport_Id(UUID importId);
+    @EntityGraph(attributePaths = {
+        "importRecord", "existingRecord", "session", "student", "resolvedBy"
+    })
+    Page<AttendanceConflict> findByImportRecord_AttendanceImport_IdOrderByCreatedAtDesc(
+        UUID importId, Pageable pageable);
 }

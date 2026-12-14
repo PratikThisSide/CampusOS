@@ -64,7 +64,7 @@ public class AttendanceImportController {
     }
 
     @GetMapping("/{id}/conflicts")
-    public ResponseEntity<List<AttendanceConflictDTO>> getImportConflicts(
+    public ResponseEntity<Page<AttendanceConflictDTO>> getImportConflicts(
             @PathVariable UUID id, Pageable pageable) {
         return ResponseEntity.ok(importService.getImportConflicts(id, pageable));
     }

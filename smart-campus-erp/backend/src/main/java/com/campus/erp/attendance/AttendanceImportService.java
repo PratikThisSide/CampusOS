@@ -14,6 +14,6 @@ public interface AttendanceImportService {
     Page<AttendanceImportDTO> listImports(String status, Pageable pageable);
     List<AttendanceImportRecordDTO> getImportRecords(UUID importId, String validationStatus);
     AttendanceImportDTO confirmImport(UUID importId);
-    List<AttendanceConflictDTO> getImportConflicts(UUID importId, Pageable pageable);
+    Page<AttendanceConflictDTO> getImportConflicts(UUID importId, Pageable pageable);
     AttendanceConflictDTO resolveConflict(UUID conflictId, ResolveConflictRequest request);
 }

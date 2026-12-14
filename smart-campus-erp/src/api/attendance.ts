@@ -218,7 +218,23 @@ class AttendanceApi {
   }
 
   async getImportConflicts(id: string): Promise<AttendanceConflict[]> {
-    return api.request(`${this.base}/import/${id}/conflicts`)
+    const conflicts: AttendanceConflict[] = []
+    const size = 100
+    let page = 0
+    let totalPages = 1
+
+    while (page < totalPages) {
+      const sp = new URLSearchParams({ page: page.toString(), size: size.toString() })
+      const result: ApiPage<AttendanceConflict> = await api.request(
+        `${this.base}/import/${id}/conflicts?${sp}`,
+      )
+      conflicts.push(...result.content)
+      totalPages = result.totalPages
+      page += 1
+      if (result.empty) break
+    }
+
+    return conflicts
   }
 
   // --- Conflicts ---
