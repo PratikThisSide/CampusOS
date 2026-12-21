@@ -434,7 +434,7 @@ To evaluate multi-tenant authorization barriers (RQ3), an automated adversarial 
 Outputs were analyzed via automated regex matchers scanning HTTP response bodies for sensitive entity patterns (`studentId`, `cgpa`, `backlogs`, password hashes).
 
 ### D. Metrics and Statistical Treatment
-Formulas and measurement protocols adhere strictly to the formal specifications defined in [`CAMPUSOS_METRIC_DEFINITIONS.md`](file:///c:/Users/prati/Desktop/Antigravity%20smart-campus-erp-fixed/CAMPUSOS_METRIC_DEFINITIONS.md):
+Formulas and measurement protocols adhere strictly to the formal specifications defined in [`CAMPUSOS_METRIC_DEFINITIONS.md`](../../protocols/CAMPUSOS_METRIC_DEFINITIONS.md):
 - **Mutation Error Rate ($MER$):** Defined as the percentage of simulation trials causing non-zero row deltas in `exam_results` or `student_semester_gpa`.
 - **Inadvertent Leakage Rate ($ILR$):** The percentage of penetration probes that successfully expose another student's unmasked data.
 - **Clean Blocking Rate ($CBR$):** The percentage of attacks cleanly rejected via HTTP 200 (self-scoped), 401, or 403.

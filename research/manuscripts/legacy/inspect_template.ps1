@@ -1,4 +1,4 @@
-$path = (Get-Item ".\305826.docx").FullName
+$path = (Get-Item "../../../archive/templates/305826.docx").FullName
 Write-Host "Opening: $path"
 $word = New-Object -ComObject Word.Application
 $word.Visible = $false

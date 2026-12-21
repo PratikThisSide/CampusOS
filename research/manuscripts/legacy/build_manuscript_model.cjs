@@ -206,37 +206,37 @@ const figures = {
   fig1: {
     id: "Figure 1",
     caption: "Figure 1: Conceptual Dual-Plane Architectural Boundary between Deterministic Record Computation and Advisory Retrieval.",
-    file: path.join(__dirname, 'research', 'figures', 'fig1_dual_plane_architecture.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig1_dual_plane_architecture.svg')
   },
   fig2: {
     id: "Figure 2",
     caption: "Figure 2: End-to-End CampusOS Component Architecture across Client, Gateway, Decoupled Planes, and Database Tiers.",
-    file: path.join(__dirname, 'research', 'figures', 'fig2_component_architecture.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig2_component_architecture.svg')
   },
   fig3: {
     id: "Figure 3",
     caption: "Figure 3: Pre-Retrieval Relational Authorization and Anti-IDOR Scoping Boundary.",
-    file: path.join(__dirname, 'research', 'figures', 'fig3_security_anti_idor.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig3_security_anti_idor.svg')
   },
   fig4: {
     id: "Figure 4",
     caption: "Figure 4: Parameterized Six-Factor Academic Risk Scoring Pipeline and Risk Tier Escalation.",
-    file: path.join(__dirname, 'research', 'figures', 'fig4_risk_scoring_model.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig4_risk_scoring_model.svg')
   },
   fig5: {
     id: "Figure 5",
     caption: "Figure 5: Role-Bounded Nine-State Academic Intervention Finite State Machine (FSM).",
-    file: path.join(__dirname, 'research', 'figures', 'fig5_intervention_fsm.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig5_intervention_fsm.svg')
   },
   fig6: {
     id: "Figure 6",
     caption: "Figure 6: Empirical Risk Sensitivity: Normalized Factor Variance Shares and Velocity-Induced Tier-Flip Rate.",
-    file: path.join(__dirname, 'research', 'figures', 'fig6_sobol_sensitivity.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig6_sobol_sensitivity.svg')
   },
   fig7: {
     id: "Figure 7",
     caption: "Figure 7: System Response Latency Percentile Distributions across Core Deterministic and Advisory Endpoints.",
-    file: path.join(__dirname, 'research', 'figures', 'fig7_latency_distributions.svg')
+    file: path.join(__dirname, '..', '..', 'figures', 'fig7_latency_distributions.svg')
   }
 };
 

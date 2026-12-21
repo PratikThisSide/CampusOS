@@ -7,7 +7,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.enum.section import WD_SECTION
 
-ROOT = Path(r"C:\Users\prati\Desktop\Antigravity smart-campus-erp-fixed")
+ROOT = Path(__file__).resolve().parent.parent / "legacy"
 SOURCE = Path(r"C:\Users\prati\Downloads\CAMPUSOS_NATURAL_UNDERGRADUATE_REVISION.docx")
 OUT = ROOT / "CAMPUSOS_HUMAN_EDITED_RESEARCH_PAPER.docx"
 TITLE = "Design and Preliminary Evaluation of a Dual-Plane Architecture for Intelligent University ERP Systems"

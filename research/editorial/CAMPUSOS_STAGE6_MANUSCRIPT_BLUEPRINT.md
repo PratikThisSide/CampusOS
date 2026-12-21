@@ -439,7 +439,7 @@ The Discussion section must transcend descriptive reporting and critically analy
 
 ## 15. Citation Architecture & Literature Mapping
 
-Every literature citation in the manuscript must be drawn exclusively from the validated reference database ([`CAMPUSOS_REFERENCE_DATABASE.md`](file:///c:/Users/prati/Desktop/Antigravity%20smart-campus-erp-fixed/CAMPUSOS_REFERENCE_DATABASE.md)):
+Every literature citation in the manuscript must be drawn exclusively from the validated reference database ([`CAMPUSOS_REFERENCE_DATABASE.md`](../literature/CAMPUSOS_REFERENCE_DATABASE.md)):
 
 | Topic / Conceptual Domain | Mandatory Citations | Specific Proposition Grounded by Citation |
 | :--- | :--- | :--- |
@@ -478,7 +478,7 @@ When generating the final 15–20 page research manuscript in Stage 7, the draft
 
 1. **Tone and Register:** Write exclusively in formal, scholarly, objective IEEE Transactions style. Adopt third-person passive or formal first-person plural (*"We design...", "Our evaluation demonstrates..."*).
 2. **No Marketing or Product Hype:** Never use terms such as *"revolutionary"*, *"seamless"*, *"blazing-fast"*, *"game-changing"*, or *"cutting-edge"*.
-3. **No Fabricated Data or Citations:** Every numerical value must match the audited metrics in this blueprint. Every citation must be drawn from [`CAMPUSOS_REFERENCE_DATABASE.md`](file:///c:/Users/prati/Desktop/Antigravity%20smart-campus-erp-fixed/CAMPUSOS_REFERENCE_DATABASE.md).
+3. **No Fabricated Data or Citations:** Every numerical value must match the audited metrics in this blueprint. Every citation must be drawn from [`CAMPUSOS_REFERENCE_DATABASE.md`](../literature/CAMPUSOS_REFERENCE_DATABASE.md).
 4. **Mandatory Reporting of Negative Results:** Dedicate full paragraphs to discussing the $0.00\%$ out-of-scope abstention rate, the $6.00\%$ unhandled HTTP 500 security exceptions, and the $40.00\%$ unrefuted false-premise queries.
 5. **Exact Mathematical Typesetting:** Typeset all fifteen equations using formal LaTeX KaTeX notation with rigorous variable and domain definitions.
 6. **Explicit Baseline Categorization:** Always label the $14.0\%$ RAG leakage and $28.4\%$ hallucination numbers as external literature/synthetic baselines.

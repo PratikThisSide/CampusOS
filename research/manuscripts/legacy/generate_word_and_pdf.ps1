@@ -19,7 +19,7 @@ $word.DisplayAlerts = 0 # wdAlertsNone
 try {
     $doc = $word.Documents.Add()
     
-    # Page Setup matching 305826.docx (Letter size, 60.0 pt margins, single column)
+    # Page Setup matching ../../../archive/templates/305826.docx (Letter size, 60.0 pt margins, single column)
     $sec = $doc.Sections.Item(1)
     $ps = $sec.PageSetup
     $ps.PageWidth = 612    # 8.5 in (Letter)

@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const figDir = path.join(__dirname, 'research', 'figures');
+const figDir = path.join(__dirname, '..', '..', 'figures');
 if (!fs.existsSync(figDir)) {
   fs.mkdirSync(figDir, { recursive: true });
 }

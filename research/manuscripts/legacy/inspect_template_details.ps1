@@ -1,4 +1,4 @@
-$path = (Get-Item ".\305826.docx").FullName
+$path = (Get-Item "../../../archive/templates/305826.docx").FullName
 $word = New-Object -ComObject Word.Application
 $word.Visible = $false
 try {

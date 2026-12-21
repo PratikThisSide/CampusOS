@@ -1,6 +1,6 @@
 param (
     [string]$inputFile = "paper.txt",
-    [string]$templateFile = "305826.docx",
+    [string]$templateFile = "../../../archive/templates/305826.docx",
     [string]$outputDocx = "CAMPUSOS_FINAL.docx",
     [string]$outputPdf = "CAMPUSOS_FINAL.pdf"
 )

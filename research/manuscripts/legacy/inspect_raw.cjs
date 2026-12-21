@@ -12,7 +12,7 @@ const files = [
 ];
 
 files.forEach(f => {
-  const content = fs.readFileSync('research/raw/' + f, 'utf8');
+  const content = fs.readFileSync('../../raw/' + f, 'utf8');
   const data = JSON.parse(content);
   console.log('=== ' + f + ' ===');
   if (Array.isArray(data)) {
