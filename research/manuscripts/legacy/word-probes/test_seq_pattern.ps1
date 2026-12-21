@@ -26,7 +26,7 @@ try {
 
     # Figure
     $r = $doc.Content; $r.Collapse(0)
-    $figPath = (Resolve-Path "research\figures\fig1_dual_plane_architecture.svg").Path
+    $figPath = (Resolve-Path "$PSScriptRoot\..\..\..\figures\fig1_dual_plane_architecture.svg").Path
     $shape = $r.InlineShapes.AddPicture($figPath)
     $shape.Width = 460; $shape.Height = 250
     $r = $doc.Content; $r.Collapse(0); $r.InsertAfter("`nFigure 1: Dual-Plane Architecture Caption.`n")

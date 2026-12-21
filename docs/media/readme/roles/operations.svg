@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="164" viewBox="0 0 354 164" role="img" aria-labelledby="title"><title id="title">Operations: Manage campus services</title><g font-family="system-ui, Segoe UI, sans-serif">
+<rect x="0" y="0" width="354" height="164" rx="19" fill="#171B32" stroke="#414762"/>
+<path d="M223 0L354 0v164h-58z" fill="#604346" opacity=".65"/>
+<path d="M274 0l80 133m-110-133 96 164m-38-164 52 90" stroke="#FFD493" stroke-opacity=".18"/>
+<rect x="21" y="20" width="42" height="42" rx="12" fill="#FFD493" stroke="none"/><g transform="translate(30 29) scale(1)" fill="none" stroke="#15182D" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5M4 10h16M6 11v7m4-7v7m4-7v7m4-7v7M3 20h18"/></g>
+<text x="22" y="104" fill="#FBFAFF" font-size="31" font-weight="730" letter-spacing="-1">Operations</text><text x="23" y="132" fill="#CDD0E6" font-size="16" font-weight="510" >Manage campus services</text>
+<path d="M317 130h15m-6-6 6 6-6 6" fill="none" stroke="#FFD493" stroke-width="2" stroke-linecap="round"/>
+</g></svg>

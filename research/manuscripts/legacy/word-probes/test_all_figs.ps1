@@ -12,7 +12,7 @@ try {
             6 { "fig6_sobol_sensitivity.svg" }
             7 { "fig7_latency_distributions.svg" }
         }
-        $svgPath = (Resolve-Path "research\figures\$name").Path
+        $svgPath = (Resolve-Path "$PSScriptRoot\..\..\..\figures\$name").Path
         $p = $doc.Paragraphs.Add()
         $p.Range.Text = "Figure $i Test:"
         $shape = $doc.InlineShapes.AddPicture($svgPath)
