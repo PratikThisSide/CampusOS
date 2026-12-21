@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/media/readme/cover/campusos.svg" alt="CampusOS. One campus, connected." width="1160">
+  <img src="docs/media/readme/cover/campusos.svg" alt="CampusOS-ERP for Colleges" width="1160">
 </p>
 
-# CampusOS
+# CampusOS-ERP for Colleges
 
-CampusOS connects academic records, campus operations, and student support in one role-aware portal. Students follow their progress, faculty manage their classes, and campus teams coordinate services across departments.
+CampusOS-ERP for Colleges connects academic records, campus operations, and student support in one role-aware portal. Students follow their progress, faculty manage their classes, and campus teams coordinate services across departments.
 
 [![CampusOS CI](https://github.com/PratikThisSide/CampusOS/actions/workflows/ci.yml/badge.svg)](https://github.com/PratikThisSide/CampusOS/actions/workflows/ci.yml)
 
